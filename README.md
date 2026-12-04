@@ -29,7 +29,7 @@ Final year computer science undergrad at NIE Mysuru.
 -->
 
 
-![snake gif](<https>://github.com/sakaleshhubli/sakaleshhubli/blob/output/github-snake-dark.svg)
+![snake gif](https://github.com/sakaleshhubli/sakaleshhubli/blob/output/github-snake-dark.svg)
 
 
 
